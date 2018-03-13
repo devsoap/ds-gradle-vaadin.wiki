@@ -8,6 +8,7 @@
     1. [[Creating a Groovy Project]]
     1. [[Creating a Kotlin Project]]
     1. [[Creating a Spring Boot Project]]
+1. [[Dependency management]]
 1. [[Tasks and configuration DSL]]
 1. [[Plugin development]]
     1. [[Building the plugin]]
