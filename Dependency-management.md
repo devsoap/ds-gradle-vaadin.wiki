@@ -1,5 +1,3 @@
-# Dependency management
-
 By default the plugin does not add any dependencies to the project but it provides helpers to allow you to easily add dependencies without needing to know too much of the details. This way you can, if you want to, define the dependencies fully yourself.
 
 ## Vaadin version
