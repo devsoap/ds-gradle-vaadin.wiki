@@ -2,17 +2,36 @@
 
 By default the plugin does not add any dependencies to the project but it provides helpers to allow you to easily add dependencies without needing to know too much of the details. This way you can, if you want to, define the dependencies fully yourself.
 
+## Vaadin version
+
+To set the Vaadin version to use in the project you should use the ``vaadin.version`` property.
+```
+vaadin {
+   version '10.0.0.beta2'
+}
+```
+
 ## Repositories
 
 The plugin provides you with easy access to both the snapshot and pre-release Vaadin repositories if you want to get the bleeding edge Vaadin artifacts. 
 
-The repositories can be added to the build in the following way:
+All Vaadin Maven repositories can be added in one go with:
+
+```groovy
+repositories {
+  vaadin.repositories()
+}
+```
+
+You can also add them one-by-one if you don't want to have them all included:
 ```groovy
 repositories {
   // Add the pre-release repository
   vaadin.prereleases()
   // Add the snapshot repository
   vaadin.snapshots()
+  // Add the addons repository
+  vaadin.addons()
 }
 
 ```
@@ -40,5 +59,17 @@ Vaadin provides a set of dependencies bundled into a platform that provides you 
 ```
 dependencies {
   implementation vaadin.platform()
+}
+```
+
+### Adding dependencies one-by-one
+
+If you don't want to add the grouped dependencies but instead add the dependencies one-by-one, you can also do that.
+```
+dependencies {
+   implementation vaadin.bom()
+   implementation vaadin.dependency('lumo-theme', false)
+   implementation vaadin.dependency('ordered-layout-flow', false)
+   implementation vaadin.dependency('button-flow', false)
 }
 ```
