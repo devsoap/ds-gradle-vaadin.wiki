@@ -1,3 +1,1 @@
-In this section you can find out how to get started with the plugin. 
-
-Please select one of the sub-categories to get started on your preferred IDE!
+Right now, you will have to figure it out for yourself. You are smart, you can do it! Later I will type this in.
