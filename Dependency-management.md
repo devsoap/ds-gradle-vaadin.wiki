@@ -9,6 +9,15 @@ vaadin {
 }
 ```
 
+## Automatically configuring the repositories and dependencies
+
+The easiest way to add all necessary repositories and dependencies is calling the ``autoconfigure()``-method of the plugin. After that you will have everyting you need.
+
+```groovy
+vaadin.autoconfigure()
+```
+If you want more fine-graned control in what gets included then read below.
+
 ## Repositories
 
 The plugin provides you with easy access to both the snapshot and pre-release Vaadin repositories if you want to get the bleeding edge Vaadin artifacts. 
