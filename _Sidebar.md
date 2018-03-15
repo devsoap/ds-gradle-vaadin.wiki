@@ -1,7 +1,4 @@
 1. [[Home]]
 1. [[Getting started]]
-   1. [[Getting Started on the console]]
-   1. [[Getting Started in Eclipse]]
-   1. [[Getting Started in Intellij IDEA]]
 1. [[Dependency management]]
 1. [[Tasks and configuration DSL]]
