@@ -1,1 +1,0 @@
-Right now, you will have to figure it out for yourself. You are smart, you can do it! Later I will type this in.
