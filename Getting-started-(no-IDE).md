@@ -1,0 +1,58 @@
+If you are new to Gradle and the Gradle Vaadin plugin then this is the right place to start. In this tutorial we will setup a project, add a runner and finally run the project only using the terminal.
+
+Start by creating a new folder for your project and move into it:
+```bash
+mkdir myapp
+cd myapp
+```
+
+Next create a new file with the following contents (*myapp/build.gradle*):
+```gradle
+plugins {
+    id 'org.akhikhl.gretty' version '2.0.0'
+    id 'com.devsoap.vaadin' version '1.0.0.M1'
+}
+
+vaadin {
+
+    // Use Vaadin 10.0.0.beta2 (Must be set before autoconfigure or adding any vaadin dependencies!)
+    version '10.0.0.beta2'
+
+    // Automatically configure repositories and dependencies. For a more fine-grained example see
+    // https://github.com/devsoap/gradle-vaadin-flow/wiki/Dependency-management
+    autoconfigure()
+}
+
+```
+Now that we have the build file set, lets create a project! In the project folder run the ``vaadinCreateProject`` task:
+```
+gradle vaadinCreateProject
+```
+Once the task has run successfully you should see the following folder structure:
+```bashe
+~/myapp $ tree
+.
+├── build.gradle  // The project build file
+└── src
+    └── main
+        ├── java
+        │   └── com
+        │       └── example
+        │           └── myapp
+        │               ├── MyappServlet.java // The servlet of the Vaadin project
+        │               └── MyappView.java // The main view of the Vaadin Project
+        └── webapp
+            └── frontend
+                └── myapp-theme.css // The application theme
+
+8 directories, 4 files
+```
+And that is all that is needed to start with the plugin.
+
+We can now run the project by using the Gretty project runner and triggering the ``appRun`` target:
+```
+~/myapp $ gradle appRun
+```
+Your project should soon then be running on http://localhost:8080/myapp
+
+
