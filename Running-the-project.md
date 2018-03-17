@@ -1,4 +1,4 @@
-The plugin does not come with a project runner so to run the project you will need to add a third-party runner to the project. On this page are listed some common options:
+The plugin does not come with a project runner so to run the project you will need to add a third-party runner. On this page are listed some common options:
 
 # Gretty
 
