@@ -13,15 +13,10 @@ plugins {
     id 'com.devsoap.vaadin-flow' version '1.0.0-M1'
 }
 
-vaadin {
 
-    // Use Vaadin 10.0.0.beta2 (Must be set before autoconfigure or adding any vaadin dependencies!)
-    version '10.0.0.beta2'
-
-    // Automatically configure repositories and dependencies. For a more fine-grained example see
-    // https://github.com/devsoap/gradle-vaadin-flow/wiki/Dependency-management
-    autoconfigure()
-}
+// Automatically configure repositories and dependencies. For a more fine-grained example see
+// https://github.com/devsoap/gradle-vaadin-flow/wiki/Dependency-management
+vaadin.autoconfigure()
 
 ```
 Now that we have the build file set, lets create a project! In the project folder run the ``vaadinCreateProject`` task:
