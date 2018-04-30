@@ -2,6 +2,6 @@
 1. [[Getting started (no IDE)]]
 1. [[Running the project]]
 1. [[Dependency management]]
-1. [[Client dependency management]]
+1. [[Client dependencies]]
 1. [[Building for production]]
 1. [[Tasks and configuration DSL]]
