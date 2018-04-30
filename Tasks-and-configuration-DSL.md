@@ -20,6 +20,10 @@ dependencies {
    <configuration> vaadin.dependency(..)  // Adds a single vaadin-* dependency
 }
 
+vaadinClientDependencies {
+   <bower/yarn> <dependency name>[:version]  // Adds a client dependency
+}
+
 ```
 
 
@@ -36,3 +40,14 @@ Optional arguments:
   --baseTheme:    The base theme to use, can be either 'lumo' or 'material'
 ```
 
+#### vaadinCreateWebComponent 
+Creates a new Web Component from a Bower/Yarn dependency
+```
+Usage: gradle vaadinCreateWebComponent [ARGS]
+
+Optional arguments:
+  --name          Component name
+  --package:      Component Java package
+  --tag:          HTML tag of the component
+  --dependency:   Bower/Yarn dependency
+```
