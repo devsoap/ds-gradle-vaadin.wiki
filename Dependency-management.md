@@ -77,6 +77,7 @@ If you don't want to add the grouped dependencies but instead add the dependenci
 ```
 dependencies {
    implementation vaadin.bom()
+   implementation vaadin.dependency('core', false)
    implementation vaadin.dependency('lumo-theme', false)
    implementation vaadin.dependency('ordered-layout-flow', false)
    implementation vaadin.dependency('button-flow', false)
