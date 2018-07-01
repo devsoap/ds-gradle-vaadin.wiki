@@ -39,6 +39,8 @@ Only turn on production mode if:
 
 If you don't need any one of those listed above, I would deploy the application in *development* mode instead.
 
+Related links:
+https://devsoap.com/production-ready-gradle-vaadin-flow-applications
 
 
 
