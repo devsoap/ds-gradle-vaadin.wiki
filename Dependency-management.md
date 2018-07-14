@@ -58,6 +58,7 @@ To add the least amount dependencies for creating a Vaadin project add the 'core
 The core dependency only includes the framework and the basic open source components.
 ```
 dependencies {
+  compile vaadin.bom()
   compile vaadin.core()
 }
 ```
@@ -67,6 +68,7 @@ dependencies {
 Vaadin provides a set of dependencies bundled into a platform that provides you with all official Vaadin components including commercial ones.
 ```
 dependencies {
+  compile vaadin.bom()
   compile vaadin.platform()
 }
 ```
@@ -85,3 +87,5 @@ dependencies {
 ```
 
 > The reason you have to add them to the *compile*-configuration is so that when you enable production mode the plugin can unpack the dependencies. If you are not using production mode then you can also add them to the *implementation* configuration.
+
+> Always add the BOM configuration if you are not using ``autoconfigure``. That will ensure the transitive dependency version are correct.
