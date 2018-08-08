@@ -10,7 +10,7 @@ Next create a new file with the following contents (*myapp/build.gradle*):
 ```gradle
 plugins {
     id 'org.akhikhl.gretty' version '2.0.0'
-    id 'com.devsoap.vaadin-flow' version '1.0.0.M2'
+    id 'com.devsoap.vaadin-flow' version '1.0.0.M4'
 }
 
 
@@ -44,9 +44,9 @@ Once the task has run successfully you should see the following folder structure
 ```
 And that is all that is needed to start with the plugin.
 
-We can now run the project by using the Gretty project runner and triggering the ``appRun`` target:
+We can now run the project by using the Gretty project runner and triggering the ``jettyRun`` target:
 ```
-~/myapp $ gradle appRun
+~/myapp $ gradle jettyRun
 ```
 Your project should soon then be running on http://localhost:8080/myapp
 
