@@ -1,5 +1,13 @@
 If you are new to Gradle and the Gradle Vaadin plugin then this is the right place to start. In this tutorial we will setup a project, add a runner and finally run the project only using the terminal.
 
+Before we can start you need to ensure you have an up-2-date version of Gradle. 
+
+If you haven't installed Gradle yet, go to https://gradle.org/install/ and follow the instructions to get it installed.
+
+If you already have Gradle installed, then you need to verify that the version you use is **Gradle 4.6 or above**. You can do that by running ``gradle -v`` in the terminal. It should output the Gradle version in use.
+
+Once that is done, we are ready to create our first project.
+
 Start by creating a new folder for your project and move into it:
 ```bash
 mkdir myapp
