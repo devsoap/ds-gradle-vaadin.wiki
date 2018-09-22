@@ -10,5 +10,5 @@ plugins {
 ```
 Once you have added the plugin you can run the project by running the ``appRun`` task:
 ```
-gradle appRun
+gradle jettyRun
 ```
