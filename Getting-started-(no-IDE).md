@@ -18,7 +18,7 @@ Next create a new file with the following contents (*myapp/build.gradle*):
 ```gradle
 plugins {
     id 'org.akhikhl.gretty' version '2.0.0'
-    id 'com.devsoap.vaadin-flow' version '1.0.0.M5'
+    id 'com.devsoap.vaadin-flow' version '1.0.0.M6'
 }
 
 
