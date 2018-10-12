@@ -4,7 +4,7 @@ Before we can start you need to ensure you have an up-2-date version of Gradle.
 
 If you haven't installed Gradle yet, go to https://gradle.org/install/ and follow the instructions to get it installed.
 
-If you already have Gradle installed, then you need to verify that the version you use is **Gradle 4.6 or above**. You can do that by running ``gradle -v`` in the terminal. It should output the Gradle version in use.
+If you already have Gradle installed, then you need to verify that the version you use is **Gradle 4.10 or above**. You can do that by running ``gradle -v`` in the terminal. It should output the Gradle version in use.
 
 Once that is done, we are ready to create our first project.
 
