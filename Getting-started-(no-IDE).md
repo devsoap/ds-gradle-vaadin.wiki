@@ -2,9 +2,11 @@ If you are new to Gradle and the Gradle Vaadin plugin then this is the right pla
 
 Before we can start you need to ensure you have an up-2-date version of Gradle. 
 
-If you haven't installed Gradle yet, go to https://gradle.org/install/ and follow the instructions to get it installed.
+If you haven't installed Gradle yet, go to https://gradle.org/install/ and follow the instructions to get it installed. Remember, you will need to use the *Gradle 5*.
 
-If you already have Gradle installed, then you need to verify that the version you use is **Gradle 4.10 or above**. You can do that by running ``gradle -v`` in the terminal. It should output the Gradle version in use.
+If you already have Gradle installed, then you need to verify that the version you use is **Gradle 5 or above**. You can do that by running ``gradle -v`` in the terminal. It should output the Gradle version in use.
+
+> If you want to quickly just try out the plugin with Gradle 4, select an older version of the plugin like 1.0.0.M5 or 1.0.0.M6. But realize that Gradle 4 won't be supported and those versions will not get any updates.
 
 Once that is done, we are ready to create our first project.
 
@@ -18,7 +20,7 @@ Next create a new file with the following contents (*myapp/build.gradle*):
 ```gradle
 plugins {
     id 'org.akhikhl.gretty' version '2.0.0'
-    id 'com.devsoap.vaadin-flow' version '1.0.0.M6'
+    id 'com.devsoap.vaadin-flow' version '1.0.0.RC1'
 }
 
 
