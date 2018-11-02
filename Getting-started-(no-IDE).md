@@ -8,6 +8,9 @@ If you already have Gradle installed, then you need to verify that the version y
 
 > If you want to quickly just try out the plugin with Gradle 4, select an older version of the plugin like 1.0.0.M5 or 1.0.0.M6. But realize that Gradle 4 won't be supported and those versions will not get any updates.
 
+> You can also use the Gradle Wrapper in your project so you do not have to install Gradle 5 globally. To do that, in the project folder run, ``gradle wrapper --gradle-version=5.0-milestone-1``. That will install Gradle 5 in your project. Just remember that when importing the project into Intellij (or Eclipse) to tell it to use the Gradle Wrapper in the project.
+
+
 Once that is done, we are ready to create our first project.
 
 Start by creating a new folder for your project and move into it:
