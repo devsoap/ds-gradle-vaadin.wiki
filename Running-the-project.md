@@ -5,7 +5,7 @@ The plugin does not come with a project runner so to run the project you will ne
 This is one of the most popular runners available. To add it you just need to apply their plugin.
 ```
 plugins {
-    id "org.akhikhl.gretty" version "2.0.0"
+    id "org.gretty" version "2.2.0"
 }
 ```
 Once you have added the plugin you can run the project by running the ``appRun`` task:
