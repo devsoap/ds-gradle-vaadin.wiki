@@ -23,7 +23,7 @@ Next create a new file with the following contents (*myapp/build.gradle*):
 ```gradle
 plugins {
     id 'org.gretty' version '2.2.0'
-    id 'com.devsoap.vaadin-flow' version '1.0.0.RC1'
+    id 'com.devsoap.vaadin-flow' version '1.0.0.RC3'
 }
 
 
