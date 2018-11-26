@@ -12,3 +12,7 @@ Once you have added the plugin you can run the project by running the ``appRun``
 ```
 gradle jettyRun
 ```
+
+# Payara
+
+Follow the instructions on https://blog.payara.fish/deploying-to-payara-server-using-gradle to deploy up Gradle and Payara.
