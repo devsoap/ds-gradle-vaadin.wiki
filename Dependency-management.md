@@ -5,7 +5,7 @@ By default the plugin does not add any dependencies to the project but it provid
 To set the Vaadin version to use in the project you should use the ``vaadin.version`` property. If the property is not set then the latest Vaadin 10 stable version will be used.
 ```
 vaadin {
-   version '10.0.0'
+   version '12.0.0'
 }
 ```
 > NOTE: IF YOU DO SET THE VERSION, THEN IT NEEDS TO BE SET **BEFORE** CALLING ANY OF THE DEPENDENCY METHODS BELOW!
