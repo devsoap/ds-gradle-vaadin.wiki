@@ -5,5 +5,5 @@
 1. [[Client dependencies]]
 1. [[Building for production]]
 1. [[Tasks and configuration DSL]]
-1. [[Proxies and Offline operation]]
+1. [[Proxies and Offline settings]]
 1. [[Examples]]
