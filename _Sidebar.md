@@ -3,7 +3,6 @@
 1. [[Running the project]]
 1. [[Dependency management]]
 1. [[Client dependencies]]
-1. [[Building for production]]
 1. [[Tasks and configuration DSL]]
 1. [[Proxies and Offline settings]]
 1. [[Examples]]
