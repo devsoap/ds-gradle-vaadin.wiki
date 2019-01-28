@@ -4,6 +4,13 @@ The plugin uses proxy settings from system properties. These can be defined eith
 
 For more examples see https://docs.gradle.org/current/userguide/build_environment.html#sec:accessing_the_web_via_a_proxy
 
+In some cases you might see an error ``npm ERR! code SELF_SIGNED_CERT_IN_CHAIN`` ([#186](https://github.com/devsoap/gradle-vaadin-flow/issues/186)) or similar when compiling in production mode. This is due to Yarn working in strict mode. You can turn off strict mode by adding the following to your build.gradle file:
+```
+vaadinClientDependencies {
+     customYarnProperties = ['strict-ssl' : false ]
+}
+```
+
 ### Offline
 
 To enable offline mode run Gradle with the ``--offline`` command line parameter. For more information about using Gradle in offline mode see https://docs.gradle.org/current/userguide/troubleshooting_dependency_resolution.html#avoiding_network_access_with_offline_mode
