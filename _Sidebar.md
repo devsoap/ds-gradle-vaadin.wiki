@@ -6,4 +6,5 @@
 1. [[Tasks and configuration DSL]]
 1. [[Proxies and Offline settings]]
 1. [[Building for production]]
+1. [[Themes and styles]]
 1. [[Examples]]
