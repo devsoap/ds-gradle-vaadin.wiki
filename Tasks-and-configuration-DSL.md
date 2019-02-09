@@ -27,7 +27,7 @@ dependencies {
    <configuration> vaadin.slf4j()                // Compatible SLF4J version
    <configuration> vaadin.groovy()               // Compatible Groovy version
    <configuration> vaadin.disableStatistics()    // Disable statistics dependendency (auto-applied when submitStatistics is set to false)
-   <configuration> vaadin.dependency(..)     // Adds a single vaadin-* dependency
+   <configuration> vaadin.dependency(..)         // Adds a single vaadin-* dependency
 }
 
 vaadinClientDependencies {
@@ -71,3 +71,38 @@ Optional arguments:
   --tag:          HTML tag of the component
   --dependency:   Bower/Yarn dependency
 ```
+
+#### vaadinCreateWebTemplate
+Creates a new Polymer Web Template
+```
+Usage: gradle vaadinCreateWebComponent [ARGS]
+
+Optional arguments:
+  --name          Component name
+  --package:      Component Java package
+  --tag:          HTML tag of the component
+```
+
+#### vaadinCreateComponent
+Creates a new Flow component
+```
+Usage: gradle vaadinCreateComponent [ARGS]
+
+Optional arguments:
+  --name          Component name
+  --package:      Component Java package
+  --tag:          HTML tag of the component
+```
+
+#### vaadinCreateComposite
+Creates a new Vaadin Flow server side composite component
+```
+Usage: gradle vaadinCreateComponent [ARGS]
+
+Optional arguments:
+  --name          Component name
+  --package:      Component Java package
+  --baseClass:    Base class the component inherits from
+```
+
+
