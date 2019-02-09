@@ -2,7 +2,7 @@ By default the plugin does not add any dependencies to the project but it provid
 
 ## Vaadin version
 
-To set the Vaadin version to use in the project you should use the ``vaadin.version`` property. If the property is not set then the latest Vaadin 10 stable version will be used.
+To set the Vaadin version to use in the project you should use the ``vaadin.version`` property. If the property is not set then the latest Vaadin 12 stable version will be used.
 ```
 vaadin {
    version '12.0.0'
@@ -13,7 +13,7 @@ vaadin {
 
 ## Automatically configuring the repositories and dependencies
 
-The easiest way to add all necessary repositories and dependencies is calling the ``autoconfigure()``-method of the plugin. After that you will have everyting you need.
+The easiest way to add all necessary repositories and dependencies is calling the ``autoconfigure()``-method of the plugin. After that you will have everything you need. By using ``autoconfigure`` the project uses the Lumo theme.
 
 ```groovy
 vaadin.autoconfigure()
@@ -65,11 +65,22 @@ dependencies {
 
 ### Platform dependencies
 
-Vaadin provides a set of dependencies bundled into a platform that provides you with all official Vaadin components including commercial ones.
+Vaadin provides a set of dependencies bundled into a platform that provides you with all official Vaadin components including commercial ones. The platform does not by default come with a theme, so you will need to select one.
 ```
 dependencies {
   implementation vaadin.bom()
   implementation vaadin.platform()
+  implementation vaadin.lumoTheme()
+}
+```
+
+### Theme dependencies 
+Vaadin comes with two base themes; **Lumo** and **Material**. Unless you are using ``autoconfigure`` you will need to select one of the themes by including their dependencies. You can do that by using the following helpers:
+```
+dependencies {
+  implementation vaadin.lumoTheme()
+  // Or
+  implementation vaadin.materialTheme()
 }
 ```
 
@@ -79,8 +90,8 @@ If you don't want to add the grouped dependencies but instead add the dependenci
 ```
 dependencies {
    implementation vaadin.bom()
-   implementation vaadin.dependency('core')
-   implementation vaadin.dependency('lumo-theme')
+   implementation vaadin.core()
+   implementation vaadin.lumoTheme()
    implementation vaadin.dependency('ordered-layout-flow')
    implementation vaadin.dependency('button-flow')
 }
