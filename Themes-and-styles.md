@@ -52,7 +52,7 @@ The templates usually looks like this:
 
 ```
 
-If you don't want to write pure HTML you can also use Groovy templates to decoratively generate the HTML by placing the ``.tpl`` files in the ``templates`` folder. Here is an example of a standard Groovy template:
+If you don't want to write pure HTML you can also use Groovy templates to declaratively generate the HTML by placing the ``.tpl`` files in the ``templates`` folder. Here is an example of a standard Groovy template:
 
 ```groovy
 link (rel:'import', href: '../bower_components/polymer/polymer-element.html')
