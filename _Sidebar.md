@@ -1,5 +1,6 @@
 1. [[Home]]
 1. [[Getting started (no IDE)]]
+1. [[Getting started (Intellij IDEA)]]
 1. [[Running the project]]
 1. [[Dependency management]]
 1. [[Client dependencies]]
