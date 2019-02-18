@@ -1,0 +1,1 @@
+In this tutorial we'll go through how to create a new Vaadin Flow Gradle project using Intellij IDEA.
