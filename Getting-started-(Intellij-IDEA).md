@@ -30,7 +30,7 @@ We are now ready to create our project. To do that open up the **build.gradle** 
 ```groovy
 plugins {
     id 'com.devsoap.vaadin-flow' version '1.0.0.RC8'
-    id 'org.gretty' version '2.3.2'
+    id 'org.gretty' version '2.3.1'
 }
 
 vaadin.autoconfigure()
