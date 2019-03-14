@@ -20,17 +20,36 @@ Another options is to use Spring Boot to package the project into a single runna
 To do it you need to use their plugin:
 ```
 plugins {
-	id 'org.springframework.boot' version '2.1.3.RELEASE'
+  id 'org.springframework.boot' version '2.1.3.RELEASE'
 }
 ```
-And then run the **bootJar** task to build the executable JAR.
+
+Then you will need to add the Spring boot dependency to your project
+```
+dependencies {
+  compile vaadin.springBoot()
+}
+```
+
+And you also need a bootstrap class
+
+```
+@SpringBootApplication
+public class App {
+    public static void main(String[] args) {
+        SpringApplication.run(App.class, args);
+    }
+}
+```
+
+And then run the project in development mode with **bootRun**:
+```
+gradle bootRun
+```
+And package the project for production into a runnable jar with **bootJar**:
 ```
 gradle bootJar
 ```
-
-
-
-
 
 # Payara
 
