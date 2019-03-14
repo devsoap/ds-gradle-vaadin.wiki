@@ -13,6 +13,25 @@ Once you have added the plugin you can run the project by running the ``appRun``
 gradle jettyRun
 ```
 
+# Spring Boot
+
+Another options is to use Spring Boot to package the project into a single runnable JAR. 
+
+To do it you need to use their plugin:
+```
+plugins {
+	id 'org.springframework.boot' version '2.1.3.RELEASE'
+}
+```
+And then run the **bootJar** task to build the executable JAR.
+```
+gradle bootJar
+```
+
+
+
+
+
 # Payara
 
 Follow the instructions on https://blog.payara.fish/deploying-to-payara-server-using-gradle to deploy up Gradle and Payara.
