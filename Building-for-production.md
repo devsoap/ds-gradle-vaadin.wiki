@@ -45,3 +45,12 @@ vaadinTranspileDependencies {
 }
 ```
 The excludes are regexps that you can use to target unwanted imports.
+
+### Javascript Heap Out Of Memory
+
+When dealing with big applications with lots of client side dependencies you might hit the default limit of heap memory provided by Yarn to Node while transpiling the dependencies. 
+
+In that case you can increase the amount of heap memory by adding the following to your build.gradle:
+```
+vaadinTranspileDependencies.yarnRunner.environment.put('NODE_OPTIONS', '--max-old-space-size=8192')
+```
