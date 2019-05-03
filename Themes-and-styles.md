@@ -29,7 +29,7 @@ By default when you create a new project a single CSS file will be created under
 
 Instead of having CSS files in the styles folder you can also use Polymer HTML templates with inline CSS. 
 
-# Custom layout templates
+# Polymer layout templates
 
 If you want to build your application using Polymer templates you can place them in the ``templates`` folder. 
 The templates usually looks like this:
@@ -51,6 +51,8 @@ The templates usually looks like this:
 </dom-module>
 
 ```
+
+# Groovy layout templates
 
 If you don't want to write pure HTML you can also use Groovy templates to declaratively generate the HTML by placing the ``.tpl`` files in the ``templates`` folder. Here is an example of a standard Groovy template:
 
