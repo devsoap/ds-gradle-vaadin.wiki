@@ -21,7 +21,7 @@ We are now ready to create our project. To do that open up the **build.gradle** 
 
 ```groovy
 plugins {
-    id 'com.devsoap.vaadin-flow' version '1.1.1'
+    id 'com.devsoap.vaadin-flow' version '1.1.2'
     id 'org.gretty' version '2.3.1'
 }
 
