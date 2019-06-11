@@ -1,0 +1,1 @@
+The Wiki has moved to [The plugin documentation site](https://docs.devsoap.com/vaadin_flow_gradle_plugin).
